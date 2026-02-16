@@ -3,8 +3,8 @@ class Database
 {
     private $host = "localhost";
     private $db_name = "topicosweb";
-    private $username = "root";
-    private $password = "4065573936";
+    private $username = "db_21031041";
+    private $password = "21031041";
 
 
     public $conn;
